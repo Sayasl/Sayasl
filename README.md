@@ -11,6 +11,7 @@ Driven by a deep passion for technology, I am eager to transition into cybersecu
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
+| Agentic AI SOC Automation                     | <a href="https://github.com/Sayasl/AI-SOC-Lab)">Lab</a>|
 | Cybersecurity & DevSecOps                     | <a href="https://github.com/Sayasl/Cybersecurity-DevSecOps-Projects">Lab</a>|
 | SOC Home Lab                                  | <a href="https://github.com/Sayasl/SOC-Home-Lab">Lab</a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://github.com/Sayasl/Traffic-Detection-Analysis-Wireshark-">Lab</a>|
